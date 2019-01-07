@@ -1,5 +1,5 @@
 # P6-Equations, by David A. Imel, copyright 2019
-This is the Rakudo Perl 6 version of Equations, a board game by WFF-n-Proof which I had previously coded in Perl 5.  Equations has been a little project for me for some years, as I am interested in teaching the computer how to play a game where it's not feasible to calculate all possible answers.  I am using this project as a vehicle for learning Perl 6.
+This is the Rakudo Perl 6 version of Equations, a [board game by WFF-n-Proof](https://www.gamesforthinkers.org/learn-to-play/) which I had previously coded in Perl 5.  Equations has been a little project for me for some years, as I am interested in teaching the computer how to play a game where it's not feasible to calculate all possible answers.  I am using this project as a vehicle for learning Perl 6.
 ## Structure
 The top level has the executable _p6-equations.p6_, as well as the _lib_ folder with all the modules and the _t_ folder with the tests for the modules.
 ## Modules
